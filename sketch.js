@@ -206,6 +206,7 @@ function draw() {
 function windowResized() {
   resizeCanvas(windowWidth, windowHeight);
   initSketch();
+  loop();
 }
 
 function fxrandRange(min, max, step) {
